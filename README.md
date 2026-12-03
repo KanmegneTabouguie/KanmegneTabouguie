@@ -42,7 +42,8 @@ Out of it grew **Retrieva**, a real **DORA third-party-ICT compliance product** 
 
 > More on this account: [**ktayl-underwriting**](https://github.com/KanmegneTabouguie/ktayl-underwriting)
 > (FastAPI + Next.js pricing engine) · [**ktayl-iam**](https://github.com/KanmegneTabouguie/ktayl-iam)
-> (IAM/IGA — the platform's RBAC source of truth).
+> (IAM/IGA — the platform's RBAC source of truth) · [**ktayl-data-platform**](https://github.com/KanmegneTabouguie/ktayl-data-platform)
+> (data engineering — dlt → S3 lake → DuckDB/dbt → CNPG → Cube → Metabase, Dagster-orchestrated).
 
 ## 🧰 Stack
 
