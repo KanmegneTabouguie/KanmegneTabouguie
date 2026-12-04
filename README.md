@@ -48,6 +48,12 @@ Out of it grew **Retrieva**, a real **DORA third-party-ICT compliance product** 
 > **Infra-as-code behind the platform:** [**minicloud-ansible**](https://github.com/KanmegneTabouguie/minicloud-ansible)
 > (bare-metal node bootstrap + Day-2 rolling upgrades) · [**minicloud-opentofu**](https://github.com/KanmegneTabouguie/minicloud-opentofu)
 > (MAAS infrastructure-as-code).
+>
+> **RAG pipeline behind the AI platform** (ingestion → gateway → UI → eval): [**minicloud-markitdown-proxy**](https://github.com/KanmegneTabouguie/minicloud-markitdown-proxy)
+> (doc conversion — Docling/MarkItDown) → [**minicloud-rag-ingest**](https://github.com/KanmegneTabouguie/minicloud-rag-ingest)
+> (chunk → embed → pgvector) → [**minicloud-litellm-custom**](https://github.com/KanmegneTabouguie/minicloud-litellm-custom)
+> (LLM gateway) → [**minicloud-open-webui**](https://github.com/KanmegneTabouguie/minicloud-open-webui)
+> (chat UI) → [**minicloud-rag-eval**](https://github.com/KanmegneTabouguie/minicloud-rag-eval) (RAGAS/Langfuse quality eval).
 
 ## 🧰 Stack
 
