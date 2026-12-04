@@ -54,6 +54,10 @@ Out of it grew **Retrieva**, a real **DORA third-party-ICT compliance product** 
 > (chunk → embed → pgvector) → [**minicloud-litellm-custom**](https://github.com/KanmegneTabouguie/minicloud-litellm-custom)
 > (LLM gateway) → [**minicloud-open-webui**](https://github.com/KanmegneTabouguie/minicloud-open-webui)
 > (chat UI) → [**minicloud-rag-eval**](https://github.com/KanmegneTabouguie/minicloud-rag-eval) (RAGAS/Langfuse quality eval).
+>
+> **Agentic AI** (OpenAI-compatible, structured citations · step streaming · resilient tools · Langfuse · RAGAS eval):
+> [**minicloud-agent**](https://github.com/KanmegneTabouguie/minicloud-agent) (LangGraph ReAct) ·
+> [**minicloud-crew-agent**](https://github.com/KanmegneTabouguie/minicloud-crew-agent) (CrewAI multi-agent, compliance-validated).
 
 ## 🧰 Stack
 
