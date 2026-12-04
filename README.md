@@ -44,6 +44,10 @@ Out of it grew **Retrieva**, a real **DORA third-party-ICT compliance product** 
 > (FastAPI + Next.js pricing engine) · [**ktayl-iam**](https://github.com/KanmegneTabouguie/ktayl-iam)
 > (IAM/IGA — the platform's RBAC source of truth) · [**ktayl-data-platform**](https://github.com/KanmegneTabouguie/ktayl-data-platform)
 > (data engineering — dlt → S3 lake → DuckDB/dbt → CNPG → Cube → Metabase, Dagster-orchestrated).
+>
+> **Infra-as-code behind the platform:** [**minicloud-ansible**](https://github.com/KanmegneTabouguie/minicloud-ansible)
+> (bare-metal node bootstrap + Day-2 rolling upgrades) · [**minicloud-opentofu**](https://github.com/KanmegneTabouguie/minicloud-opentofu)
+> (MAAS infrastructure-as-code).
 
 ## 🧰 Stack
 
